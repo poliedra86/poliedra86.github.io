@@ -13,8 +13,8 @@
 		<meta property="og:url" content="https://chiaradabusti.com/"/>
 		<meta property="og:locale" content="en_US"/>
 		<meta property="og:site_name" content="Chiara Maria Dabusti"/>
-		<meta property="og:image" content="https://chiaradabusti.com/img/Dabusti_Chiara_Maria.jpg"/>
-		<meta property="og:image:type" content="image/jpeg"/>
+		<meta property="og:image" content="https://chiaradabusti.com/img/Dabusti_Chiara_Maria.webp"/>
+		<meta property="og:image:type" content="image/webp"/>
 		<meta property="og:image:width" content="405"/>
 		<meta property="og:image:height" content="405"/>
 		<meta property="og:image:alt" content="Chiara Maria Dabusti portrait"/>
@@ -22,7 +22,7 @@
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content="Chiara Maria Dabusti - Digital Product Manager">
 		<meta name="twitter:description" content="Product Manager with strong background in digital projects, web marketing and analytics, SEO, SEM, online brand strategy.">
-		<meta name="twitter:image" content="https://chiaradabusti.com/img/Dabusti_Chiara_Maria.jpg">
+		<meta name="twitter:image" content="https://chiaradabusti.com/img/Dabusti_Chiara_Maria.webp">
 		<meta name="twitter:image:alt" content="Chiara Maria Dabusti portrait">
 		<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png">
 		<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png">
@@ -37,9 +37,12 @@
 		<!-- Load fonts asynchronously to avoid render-blocking -->
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Source+Serif+4:opsz@8..60&display=swap" media="print" onload="this.media='all'">
 		<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Source+Serif+4:opsz@8..60&display=swap"></noscript>
-		<link rel="stylesheet" href="/style.css">
-		<!-- Preload the LCP image to improve Largest Contentful Paint score -->
+		<!-- Preload critical assets: stylesheet, LCP hero, and CSS background images -->
+		<link rel="preload" as="style" href="/style.css">
 		<link rel="preload" as="image" href="/img/artemest-hero.webp">
+		<link rel="preload" as="image" href="/img/what-i-love.webp">
+		<link rel="preload" as="image" href="/img/typewriter.webp">
+		<link rel="stylesheet" href="/style.css">
 		<!-- Structured data: Person schema for rich search results -->
 		<script type="application/ld+json">
 		{
@@ -47,7 +50,7 @@
 			"@type": "Person",
 			"name": "Chiara Maria Dabusti",
 			"url": "https://chiaradabusti.com/",
-			"image": "https://chiaradabusti.com/img/Dabusti_Chiara_Maria.jpg",
+			"image": "https://chiaradabusti.com/img/Dabusti_Chiara_Maria.webp",
 			"jobTitle": "Digital Product Manager",
 			"description": "Product Manager with strong background in digital projects, web marketing and analytics, SEO, SEM, online brand strategy.",
 			"sameAs": [
@@ -145,7 +148,7 @@
 					<div class="block">
 						<a href="https://eshop.qubicaamf.com/" target="_blank" rel="noopener noreferrer">
 							<div class="with-hover-effect">
-								<img src="img/eshop.jpg" width="520" height="340" alt="QubicaAMF Spare Parts eShop" class="mx-auto" loading="lazy">
+								<img src="img/eshop.webp" width="520" height="340" alt="QubicaAMF Spare Parts eShop" class="mx-auto" loading="lazy">
 							</div>
 							<span class="portfolio-descr-text">QubicaAMF Spare Parts eShop</span>
 						</a>
@@ -155,7 +158,7 @@
 					<div class="block">
 						<a href="https://www.alexanderwang.com/" target="_blank" rel="noopener noreferrer">
 							<div class="with-hover-effect">
-								<img src="img/wang.jpg" width="520" height="340" alt="Alexander Wang E-commerce website" class="mx-auto" loading="lazy">
+								<img src="img/wang.webp" width="520" height="340" alt="Alexander Wang E-commerce website" class="mx-auto" loading="lazy">
 							</div>
 							<span class="portfolio-descr-text">Alexander Wang E-commerce</span>
 						</a>
@@ -165,7 +168,7 @@
 					<div class="block">
 						<a href="https://www.justcavalli.com" target="_blank" rel="noopener noreferrer">
 							<div class="with-hover-effect">
-								<img src="img/justcavalli.jpg" width="520" height="340" alt="Just Cavalli E-commerce website" class="mx-auto" loading="lazy">
+								<img src="img/justcavalli.webp" width="520" height="340" alt="Just Cavalli E-commerce website" class="mx-auto" loading="lazy">
 							</div>
 							<span class="portfolio-descr-text">Just Cavalli E-commerce</span>
 						</a>
@@ -175,7 +178,7 @@
 					<div class="block">
 						<a href="https://www.maisonmargiela.com" target="_blank" rel="noopener noreferrer">
 							<div class="with-hover-effect">
-								<img src="img/maison-margiela.jpg" width="520" height="340" alt="Maison Margiela E-commerce website" class="mx-auto" loading="lazy">
+								<img src="img/maison-margiela.webp" width="520" height="340" alt="Maison Margiela E-commerce website" class="mx-auto" loading="lazy">
 							</div>
 							<span class="portfolio-descr-text">Maison Margiela E-commerce</span>
 						</a>
@@ -185,7 +188,7 @@
 					<div class="block">
 						<a href="https://www.karl.com/" target="_blank" rel="noopener noreferrer">
 							<div class="with-hover-effect">
-								<img src="img/karl.jpg" width="520" height="340" alt="Karl Lagerfeld E-commerce website" class="mx-auto" loading="lazy">
+								<img src="img/karl.webp" width="520" height="340" alt="Karl Lagerfeld E-commerce website" class="mx-auto" loading="lazy">
 							</div>
 							<span class="portfolio-descr-text">Karl Lagerfeld E-commerce</span>
 						</a>
@@ -195,7 +198,7 @@
 					<div class="block">
 						<a href="https://www.caffitaly.com" target="_blank" rel="noopener noreferrer">
 							<div class="with-hover-effect">
-								<img src="img/caffitaly.jpg" width="520" height="340" alt="Caffitaly System E-commerce website" class="mx-auto" loading="lazy">
+								<img src="img/caffitaly.webp" width="520" height="340" alt="Caffitaly System E-commerce website" class="mx-auto" loading="lazy">
 							</div>
 							<span class="portfolio-descr-text">Caffitaly System E-commerce</span>
 						</a>
@@ -205,7 +208,7 @@
 					<div class="block">
 						<a href="https://www.diegodallapalma.com" target="_blank" rel="noopener noreferrer">
 							<div class="with-hover-effect">
-								<img src="img/ddp.jpg" width="520" height="340" alt="Diego dalla Palma E-commerce website" class="mx-auto" loading="lazy">
+								<img src="img/ddp.webp" width="520" height="340" alt="Diego dalla Palma E-commerce website" class="mx-auto" loading="lazy">
 							</div>
 							<span class="portfolio-descr-text">Diego dalla Palma E-commerce</span>
 						</a>
@@ -251,14 +254,14 @@
 						<h2 class="dark">Find out more about me</h2>
 						<a href="https://it.linkedin.com/in/chiaramariadabusti" class="button-enhanced with-hover-effect button-lin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 					</div>
-					<div class="md:col-span-3 min-h-[600px] bg-[url(/img/typewriter.png)] bg-no-repeat bg-cover bg-center order-2 md:order-1"></div>
+					<div class="md:col-span-3 min-h-[600px] bg-[url(/img/typewriter.webp)] bg-no-repeat bg-cover bg-center order-2 md:order-1"></div>
 				</div>
 				<footer class="text-base font-light text-center text-brand-bordeaux font-noto-sans">Made with &hearts; by Chiara Maria in Bologna.</footer>
 			</div>
 		</section>
 		</main>
 
-		<script src="/script.js"></script>
+		<script src="/script.js" defer></script>
 
 	</body>
 </html>
