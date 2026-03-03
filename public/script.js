@@ -25,4 +25,12 @@
   arrow.addEventListener("click", function () {
     scroll(secondBlock.offsetTop, 300);
   });
+
+  // Allow keyboard activation (Enter / Space) for accessibility
+  arrow.addEventListener("keydown", function (event) {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      scroll(secondBlock.offsetTop, 300);
+    }
+  });
 })();
