@@ -34,6 +34,12 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
+      # Cloudflare lets browsers cache style.css for hours: a new URL per deploy
+      # keeps new HTML from being paired with old CSS
+      - name: Version the stylesheet URL
+        run: |
+          sed -i "s#/style\.css\"#/style.css?v=${GITHUB_SHA::8}\"#g" public/index.html
+          test "$(grep -c "style.css?v=" public/index.html)" -eq 2
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
