@@ -10,7 +10,7 @@ This project uses Tailwind CSS for styling alongside custom CSS.
 
 ### Prerequisites
 
-- Node.js (v22 or higher)
+- Node.js (v24, see `.nvmrc`)
 - npm
 
 ### Getting Started
@@ -46,7 +46,7 @@ The site automatically deploys to GitHub Pages when changes are pushed to the `m
 The project includes custom colors and fonts in `tailwind.config.js` that match the existing design:
 
 - Custom color palette (brand-pink, brand-yellow, etc.)
-- Custom font families (colaborate-bold, colaborate-light, etc.)
+- Custom font families (noto-sans, source-serif)
 - Custom font sizes
 
 ### File Structure
@@ -54,10 +54,11 @@ The project includes custom colors and fonts in `tailwind.config.js` that match 
 ```
 ├── src/
 │   └── input.css          # Tailwind input file with custom CSS
-├── dist/
-│   └── style.css          # Generated output CSS (do not edit directly)
-├── tailwind.config.js      # Tailwind configuration
-├── index.html             # Main HTML file
-├── script.js              # JavaScript functionality
-└── .github/workflows/      # GitHub Actions for deployment
+├── public/                # Published site
+│   ├── index.html         # Main HTML file
+│   ├── script.js          # JavaScript functionality
+│   ├── style.css          # Generated CSS, not committed (do not edit directly)
+│   └── img/               # Images and favicons
+├── tailwind.config.js     # Tailwind configuration
+└── .github/workflows/     # GitHub Actions for deployment
 ```
