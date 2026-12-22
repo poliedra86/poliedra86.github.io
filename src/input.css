@@ -1,72 +1,106 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source(none);
+@source "../public/*.html";
 
-ol,
-ul {
-  list-style: none;
+@theme {
+  --color-brand-pink: #f0a4a5;
+  --color-brand-lightpink: #f5e3e5;
+  --color-brand-yellow: #dcc742;
+  --color-brand-teal: #9fbfbc;
+  --color-brand-teal-dark: #4f7571;
+  --color-brand-coral: #f0866c;
+  --color-brand-beige: #d8bea8;
+  --color-brand-grey: #707070;
+  --color-brand-grey-2: #7d7d7d;
+  --color-brand-bordeaux: #5c0220;
+
+  --font-noto-sans: "Noto Sans", sans-serif;
+  --font-source-serif: "Source Serif 4", serif;
 }
 
-blockquote,
-q {
-  quotes: none;
-}
+/* Element styles live in the base layer so utility classes can override them */
+@layer base {
+  ol,
+  ul {
+    list-style: none;
+  }
 
-blockquote:before,
-blockquote:after,
-q:before,
-q:after {
-  content: "";
-  content: none;
-}
+  blockquote,
+  q {
+    quotes: none;
+  }
 
-table {
-  border-collapse: collapse;
-  border-spacing: 0;
-}
+  blockquote:before,
+  blockquote:after,
+  q:before,
+  q:after {
+    content: "";
+    content: none;
+  }
 
-@layer utilities {
-  .noto-sans-500 {
-    font-family: "Noto Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 500;
-    font-style: normal;
-    font-variation-settings: "wdth" 100;
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    line-height: 1;
+    @apply text-white;
+  }
+
+  h1 {
+    margin: 0 0 35px 0;
     @apply font-medium font-noto-sans;
   }
-}
+  h2 {
+    @apply mb-4 text-4xl font-medium font-noto-sans;
+  }
 
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
+  h2.dark {
+    @apply text-brand-bordeaux border-brand-bordeaux;
+  }
+
+  h3 {
+    color: #7d7d7d;
+    text-align: center;
+    @apply font-medium font-noto-sans;
+  }
+
+  section {
+    @apply py-12;
+  }
+
+  ul {
+    list-style-image: url("img/freccia-bullet.svg");
+    margin-left: 1.1rem;
+    @apply text-lg list-outside;
+  }
+
+  li {
+    @apply font-normal font-source-serif;
+    padding-left: 1rem;
+    margin-bottom: 0.8rem;
+  }
+
+  @media only screen and (max-width: 750px) and (orientation: landscape) {
+    h1 {
+      font-size: 4rem;
+      margin-bottom: 2%;
+    }
   }
 }
 
-body {
-  line-height: 1;
-  @apply text-white;
-}
-
-h1 {
-  margin: 0 0 35px 0;
-  @apply font-medium font-noto-sans;
-}
-h2 {
-  @apply mb-4 text-4xl font-medium font-noto-sans;
-}
-
-h2.dark {
-  @apply text-brand-bordeaux border-brand-bordeaux;
-}
-
-h3 {
-  color: #7d7d7d;
-  text-align: center;
-  @apply font-medium font-noto-sans;
-}
-
-section {
-  @apply py-12;
+@utility noto-sans-500 {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }
 
 .hidden {
@@ -120,18 +154,6 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
-}
-
-ul {
-  list-style-image: url("img/freccia-bullet.svg");
-  margin-left: 1.1rem;
-  @apply text-lg list-outside;
-}
-
-li {
-  @apply font-normal font-source-serif;
-  padding-left: 1rem;
-  margin-bottom: 0.8rem;
 }
 
 .block img {
@@ -254,10 +276,5 @@ footer {
 @media only screen and (max-width: 750px) and (orientation: landscape) {
   #logo {
     display: none;
-  }
-
-  h1 {
-    font-size: 4rem;
-    margin-bottom: 2%;
   }
 }

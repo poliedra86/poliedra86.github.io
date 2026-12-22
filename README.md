@@ -43,21 +43,19 @@ The site automatically deploys to GitHub Pages when changes are pushed to the `m
 
 ### Tailwind Configuration
 
-The project includes custom colors and fonts in `tailwind.config.js` that match the existing design:
+The project includes custom colors and fonts in the `@theme` block of `src/input.css` that match the existing design:
 
 - Custom color palette (brand-pink, brand-yellow, etc.)
 - Custom font families (noto-sans, source-serif)
-- Custom font sizes
 
 ### File Structure
 
 ```
 ├── src/
-│   └── input.css          # Tailwind input file with custom CSS
+│   └── input.css          # Tailwind theme and custom CSS
 ├── public/                # Published site
 │   ├── index.html         # Main HTML file
 │   ├── style.css          # Generated CSS, not committed (do not edit directly)
 │   └── img/               # Images and favicons
-├── tailwind.config.js     # Tailwind configuration
 └── .github/workflows/     # GitHub Actions for deployment
 ```
