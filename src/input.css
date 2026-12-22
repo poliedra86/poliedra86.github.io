@@ -36,6 +36,12 @@ table {
   }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   line-height: 1;
   @apply text-white;
@@ -139,11 +145,12 @@ li {
 }
 
 .portfolio-descr-skills {
-  @apply text-lg font-light text-brand-teal font-noto-sans;
+  @apply text-lg font-light text-brand-teal-dark font-noto-sans;
 }
 
 #fourthblock {
   background-color: #f0866c;
+  @apply text-brand-bordeaux;
 }
 
 #fourthblock p {

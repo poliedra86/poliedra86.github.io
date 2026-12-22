@@ -20,5 +20,5 @@ Single-page static portfolio for Chiara Maria Dabusti, live at https://chiaradab
 ## Keep in sync
 
 - **Title, description, job title**: repeated in `index.html` across the meta tags, Open Graph, Twitter card and JSON-LD.
-- **Images**: the page uses `.webp`; most `.jpg`/`.png` files beside them are the originals. Each `<img>` sets `width`, `height`, `alt` and `loading`. The hero and the two CSS background images also have `<link rel="preload">` entries in the `<head>`, so update those when renaming.
+- **Images**: the page uses `.webp`; most `.jpg`/`.png` files beside them are the originals. Each `<img>` sets `width`, `height`, `alt` and `loading`. The Artemest images also have a smaller variant (`-400` or `-800`) listed in `srcset`; regenerate both sizes when replacing one.
 - **Content changes**: update `<lastmod>` in `public/sitemap.xml`.

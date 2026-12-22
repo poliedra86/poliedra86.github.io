@@ -9,6 +9,7 @@ module.exports = {
         "brand-lightpink": "#F5E3E5",
         "brand-yellow": "#dcc742",
         "brand-teal": "#9fbfbc",
+        "brand-teal-dark": "#4f7571",
         "brand-coral": "#f0866c",
         "brand-beige": "#d8bea8",
         "brand-grey": "#707070",

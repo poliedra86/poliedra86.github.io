@@ -38,11 +38,8 @@
 		<!-- Load fonts asynchronously to avoid render-blocking -->
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Source+Serif+4:opsz@8..60&display=swap" media="print" onload="this.media='all'">
 		<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&family=Source+Serif+4:opsz@8..60&display=swap"></noscript>
-		<!-- Preload critical assets: stylesheet, LCP hero, and CSS background images -->
+		<!-- Preload the stylesheet -->
 		<link rel="preload" as="style" href="/style.css">
-		<link rel="preload" as="image" href="/img/artemest-hero.webp">
-		<link rel="preload" as="image" href="/img/what-i-love.webp">
-		<link rel="preload" as="image" href="/img/typewriter.webp">
 		<link rel="stylesheet" href="/style.css">
 		<!-- Structured data: Person schema for rich search results -->
 		<script type="application/ld+json">
@@ -96,12 +93,14 @@
 					<h1 class="text-6xl">Ciao! I&rsquo;m Chiara Maria,</h1>
 					<p class="text-4xl">I&rsquo;m into E-commerce and Digital Products.</p>
 				</div>
-				<svg version="1.1" id="arrow" role="button" tabindex="0" aria-label="Scroll to content" class="mx-auto mt-4 mb-12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-					width="29px" height="17px" viewBox="580.775 412.445 29 17" enable-background="new 580.775 412.445 29 17" xml:space="preserve">
-					<path fill="#FFFFFF" d="M609.531,414.454c0.326,0.323,0.326,0.854,0,1.176l-13.66,13.56c-0.328,0.322-0.862,0.322-1.188,0
-					l-13.664-13.561c-0.326-0.323-0.326-0.853,0-1.176l1.779-1.765c0.326-0.324,0.859-0.324,1.186,0l10.699,10.618
-					c0.326,0.321,0.86,0.321,1.187,0l10.697-10.616c0.324-0.324,0.859-0.324,1.186,0L609.531,414.454z"/>
-				</svg>
+				<a href="#secondblock" id="arrow" aria-label="Scroll to content" class="p-3 mx-auto mt-1 mb-9">
+					<svg version="1.1" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+						width="29px" height="17px" viewBox="580.775 412.445 29 17" enable-background="new 580.775 412.445 29 17" xml:space="preserve">
+						<path fill="#FFFFFF" d="M609.531,414.454c0.326,0.323,0.326,0.854,0,1.176l-13.66,13.56c-0.328,0.322-0.862,0.322-1.188,0
+						l-13.664-13.561c-0.326-0.323-0.326-0.853,0-1.176l1.779-1.765c0.326-0.324,0.859-0.324,1.186,0l10.699,10.618
+						c0.326,0.321,0.86,0.321,1.187,0l10.697-10.616c0.324-0.324,0.859-0.324,1.186,0L609.531,414.454z"/>
+					</svg>
+				</a>
 			</div>
 		</header>
 		<main>
@@ -130,18 +129,18 @@
 				<div class="grid grid-cols-2 grid-rows-3 gap-6 mb-2 lg:grid-rows-2 lg:grid-cols-3">
 					<div class="col-span-2 row-span-2">
 						<a class="with-hover-effect" href="https://artemest.com" target="_blank" rel="noopener noreferrer">
-							<img src="img/artemest-hero.webp" width="2094" height="1182" alt="Artemest online store — hero screenshot" class="object-contain w-full" loading="eager">
+							<img src="img/artemest-hero.webp" srcset="img/artemest-hero-800.webp 800w, img/artemest-hero.webp 1600w" sizes="(min-width: 1310px) 792px, (min-width: 1024px) 61vw, 92vw" width="1600" height="903" alt="Artemest online store — hero screenshot" class="object-contain w-full" loading="lazy">
 						</a>
 					</div>
 
 					<div class="lg:col-start-3">
 						<a class="with-hover-effect" href="https://artemest.com/categories/furniture/seating/armchairs-and-sofas" target="_blank" rel="noopener noreferrer">
-							<img src="img/artemest-2.webp" width="2802" height="1498" alt="Artemest armchairs and sofas category page" class="object-contain w-full" loading="lazy">
+							<img src="img/artemest-2.webp" srcset="img/artemest-2-400.webp 400w, img/artemest-2.webp 800w" sizes="(min-width: 1310px) 384px, (min-width: 1024px) 31vw, 46vw" width="800" height="428" alt="Artemest armchairs and sofas category page" class="object-contain w-full" loading="lazy">
 						</a>
 					</div>
 					<div class="lg:col-start-3 lg:row-start-2">
 						<a class="with-hover-effect" href="https://artemest.com/magazine/looking-around/a-symphony-of-splendor-on-lake-garda" target="_blank" rel="noopener noreferrer">
-							<img src="img/artemest-3.webp" width="2638" height="1502" alt="Artemest magazine article — A Symphony of Splendor on Lake Garda" class="object-contain w-full" loading="lazy">
+							<img src="img/artemest-3.webp" srcset="img/artemest-3-400.webp 400w, img/artemest-3.webp 800w" sizes="(min-width: 1310px) 384px, (min-width: 1024px) 31vw, 46vw" width="800" height="455" alt="Artemest magazine article — A Symphony of Splendor on Lake Garda" class="object-contain w-full" loading="lazy">
 						</a>
 					</div>
 				</div>
@@ -167,7 +166,7 @@
 							<div class="with-hover-effect">
 								<img src="img/wang.webp" width="520" height="340" alt="Alexander Wang E-commerce website" class="mx-auto" loading="lazy">
 							</div>
-							<span class="portfolio-descr-text">Alexander Wang E-commerce</span>
+							<span class="portfolio-descr-text">Alexander Wang <span class="whitespace-nowrap">E-commerce</span></span>
 						</a>
 						<p class="portfolio-descr-skills">project management</p>
 					</div>
@@ -177,7 +176,7 @@
 							<div class="with-hover-effect">
 								<img src="img/justcavalli.webp" width="520" height="340" alt="Just Cavalli E-commerce website" class="mx-auto" loading="lazy">
 							</div>
-							<span class="portfolio-descr-text">Just Cavalli E-commerce</span>
+							<span class="portfolio-descr-text">Just Cavalli <span class="whitespace-nowrap">E-commerce</span></span>
 						</a>
 						<p class="portfolio-descr-skills">project management, UX</p>
 					</div>
@@ -187,7 +186,7 @@
 							<div class="with-hover-effect">
 								<img src="img/maison-margiela.webp" width="520" height="340" alt="Maison Margiela E-commerce website" class="mx-auto" loading="lazy">
 							</div>
-							<span class="portfolio-descr-text">Maison Margiela E-commerce</span>
+							<span class="portfolio-descr-text">Maison Margiela <span class="whitespace-nowrap">E-commerce</span></span>
 						</a>
 						<p class="portfolio-descr-skills">project management, email marketing, UX</p>
 					</div>
@@ -197,7 +196,7 @@
 							<div class="with-hover-effect">
 								<img src="img/karl.webp" width="520" height="340" alt="Karl Lagerfeld E-commerce website" class="mx-auto" loading="lazy">
 							</div>
-							<span class="portfolio-descr-text">Karl Lagerfeld E-commerce</span>
+							<span class="portfolio-descr-text">Karl Lagerfeld <span class="whitespace-nowrap">E-commerce</span></span>
 						</a>
 						<p class="portfolio-descr-skills">project management, SEO &amp; SEM</p>
 					</div>
@@ -207,7 +206,7 @@
 							<div class="with-hover-effect">
 								<img src="img/caffitaly.webp" width="520" height="340" alt="Caffitaly System E-commerce website" class="mx-auto" loading="lazy">
 							</div>
-							<span class="portfolio-descr-text">Caffitaly System E-commerce</span>
+							<span class="portfolio-descr-text">Caffitaly System <span class="whitespace-nowrap">E-commerce</span></span>
 						</a>
 						<p class="portfolio-descr-skills">project management, web marketing</p>
 					</div>
@@ -217,7 +216,7 @@
 							<div class="with-hover-effect">
 								<img src="img/ddp.webp" width="520" height="340" alt="Diego dalla Palma E-commerce website" class="mx-auto" loading="lazy">
 							</div>
-							<span class="portfolio-descr-text">Diego dalla Palma E-commerce</span>
+							<span class="portfolio-descr-text">Diego dalla Palma <span class="whitespace-nowrap">E-commerce</span></span>
 						</a>
 						<p class="portfolio-descr-skills">project management, email marketing</p>
 					</div>
@@ -267,8 +266,6 @@
 			</div>
 		</section>
 		</main>
-
-		<script src="/script.js" defer></script>
 
 	</body>
 </html>

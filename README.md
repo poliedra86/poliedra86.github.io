@@ -56,7 +56,6 @@ The project includes custom colors and fonts in `tailwind.config.js` that match 
 │   └── input.css          # Tailwind input file with custom CSS
 ├── public/                # Published site
 │   ├── index.html         # Main HTML file
-│   ├── script.js          # JavaScript functionality
 │   ├── style.css          # Generated CSS, not committed (do not edit directly)
 │   └── img/               # Images and favicons
 ├── tailwind.config.js     # Tailwind configuration

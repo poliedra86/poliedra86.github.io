@@ -2,7 +2,6 @@
   "name": "poliedra86.github.io",
   "version": "1.0.0",
   "description": "il sito è visibile a [questo link](https://poliedra86.github.io/)",
-  "main": "script.js",
   "scripts": {
     "start": "kservez -p=7777 public",
     "watch": "tailwindcss -i ./src/input.css -o ./public/style.css --watch",
